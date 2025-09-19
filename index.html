@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>A Peixaria do Roberto Carlos</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-peixaria.png" alt="fachada de uma peixaria simples na beira da estrada">
+            <p>Em uma estrada de litoral, seu carro quebra. Você decide procurar ajuda a pé, e a única construção à vista é uma peixaria simples com uma placa escrita à mão: "Peixaria do Roberto Carlos". O cheiro de peixe fresco e a música suave o convidam a entrar.</p>
+            <button class="btn-proximo" data-proximo="1">Entrar na peixaria</button>
+            <button class="btn-proximo" data-proximo="2">Tentar consertar o carro</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Dentro da peixaria, um senhor simpático e de olhos azuis o recebe. As paredes são adornadas com fotos antigas e objetos de mar. Ele oferece um prato especial, mas você nota que a música ambiente parece vir de uma jukebox misteriosa. O que você faz?</p>
+            <button class="btn-proximo" data-proximo="3">Pedir o prato especial</button>
+            <button class="btn-proximo" data-proximo="4">Perguntar sobre a jukebox</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>Você tenta consertar o carro, mas não consegue. O sol se põe e a noite cai. Você volta para a estrada sem solução e decide pedir carona para voltar. A peixaria ainda estava lá, mas você não conseguiu experimentá-la.</p>
+            <button class="btn-proximo" data-proximo="5">Voltar e tentar entrar na peixaria</button>
+        </div>
+        <div class="passo" id="passo-3">
+            <p>O prato que o senhor serve é o melhor que você já provou. Ele conta que o segredo é o amor pelo mar e pela música. A experiência te enche de paz e você se sente renovado.</p>
+            <button class="btn-proximo" data-proximo="6">Perguntar o segredo da jukebox</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="img/cenario-sem-musica.png" alt="juke box antiga">
+            <p>Você se aproxima da jukebox e a examina, mas ela parece desligada. A música continua tocando. Você se sente um pouco frustrado e volta para o balcão.</p>
+            <button class="btn-proximo" data-proximo="7">Decidir o que fazer em seguida</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>Você volta para a peixaria. A porta se abre e o senhor o recebe com um sorriso. Ele diz que te esperava. A música volta a tocar e você se sente em casa.</p>
+            <button class="btn-proximo" data-proximo="1">Entrar na peixaria</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>O senhor ri e aponta para o mar, visível da janela. "Não é a máquina que toca, é o mar", ele diz. "É a lembrança das canções que me guiavam na juventude, misturada com o som das ondas".</p>
+            <button class="btn-proximo" data-proximo="8">Se despedir e seguir viagem</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>O senhor o convida para provar o prato especial. O sabor é incrível e te transporta para um lugar de paz. Ele te conta que o segredo é a inspiração que ele busca na música para navegar.</p>
+            <button class="btn-proximo" data-proximo="6">Perguntar o segredo da jukebox</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>Ao sair, você nota que o carro está perfeitamente consertado. A peixaria, a música e o senhor parecem desaparecer ao longe. Você segue viagem, sabendo que essa foi uma experiência mágica.</p>
+            <button class="btn-proximo" data-proximo="9">Tentar encontrar a peixaria novamente</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p>Você procura, mas não encontra a peixaria. Ela parece ter existido apenas para você, naquele momento. Agora você entende o verdadeiro segredo do lugar.</p>
+        </div>
+
+        <div class="passo" id="passo-10">
+            <p>Aqui você voltaria para a etapa 7 ou 6, dependendo da sua escolha, para seguir em frente na história.</p>
+        </div>
+
+        <div class="passo" id="passo-11">
+            <p>Aqui você voltaria para a etapa 9, para seguir em frente na história.</p>
+        </div>
+
+        <div class="passo" id="passo-12">
+            <p>Aqui você voltaria para a etapa 11, para seguir em frente na história.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
